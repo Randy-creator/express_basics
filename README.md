@@ -1,16 +1,16 @@
-# 🚀 Backend Express - Clean Architecture
+# Backend Express - Clean Architecture
 
-## 📌 Description
+## Description
 
-Ce projet est une API backend construite avec **Express.js** en suivant des principes de **clean code** et une architecture modulaire :
+This project is a backend API built with Express.js following clean code principles and a modular architecture.
 
-* Séparation des responsabilités (routes, controllers, services…)
-* Gestion centralisée des erreurs
-* Structure scalable et maintenable
+* Separation of concerns (routes, controllers, services)
+* Centralized error handling
+* Scalable and maintainable structure
 
 ---
 
-## 📁 Structure du projet
+## Project Structure
 
 ```bash
 .
@@ -42,7 +42,7 @@ Ce projet est une API backend construite avec **Express.js** en suivant des prin
 
 ---
 
-## ⚙️ Installation
+## Installation
 
 ```bash
 npm install
@@ -50,15 +50,15 @@ npm install
 
 ---
 
-## ▶️ Lancer le projet
+## Run the Project
 
-### Mode développement (avec reload automatique)
+### Development mode (with auto-reload)
 
 ```bash
 npm run dev
 ```
 
-### Mode production
+### Production mode
 
 ```bash
 npm start
@@ -66,7 +66,7 @@ npm start
 
 ---
 
-## 🌐 URL de base
+## Base URL
 
 ```
 http://localhost:3000/api
@@ -74,15 +74,15 @@ http://localhost:3000/api
 
 ---
 
-## 📡 Endpoints à tester
+## Endpoints
 
-### 🟢 Health check
+### Health Check
 
 ```http
 GET /api/health
 ```
 
-Réponse :
+Response:
 
 ```json
 {
@@ -93,9 +93,9 @@ Réponse :
 
 ---
 
-### 👤 Users
+### Users
 
-#### 🔹 Get tous les users
+#### Get all users
 
 ```http
 GET /api/users
@@ -103,13 +103,13 @@ GET /api/users
 
 ---
 
-#### 🔹 Get user par ID
+#### Get user by ID
 
 ```http
 GET /api/users/:id
 ```
 
-Exemple :
+Example:
 
 ```
 GET /api/users/1
@@ -117,13 +117,13 @@ GET /api/users/1
 
 ---
 
-#### 🔹 Créer un user
+#### Create user
 
 ```http
 POST /api/users
 ```
 
-Body :
+Body:
 
 ```json
 {
@@ -134,11 +134,11 @@ Body :
 
 ---
 
-## ⚠️ Gestion des erreurs
+## Error Handling
 
-Toutes les erreurs sont centralisées via un middleware :
+All errors are handled through a centralized middleware.
 
-Format standard :
+Standard format:
 
 ```json
 {
@@ -149,9 +149,9 @@ Format standard :
 
 ---
 
-## 🔧 Variables d’environnement
+## Environment Variables
 
-Créer un fichier `.env` :
+Create a `.env` file:
 
 ```env
 PORT=3000
@@ -161,36 +161,36 @@ CLIENT_URL=http://localhost:5173
 
 ---
 
-## 🧱 Architecture
+## Architecture
 
-* **Routes** → définissent les endpoints
-* **Controllers** → gèrent les requêtes/réponses
-* **Services** → logique métier
-* **Repositories** → accès aux données
-* **Middlewares** → erreurs, 404, etc.
-
----
-
-## ✅ Bonnes pratiques appliquées
-
-* Structure modulaire et scalable
-* Séparation des responsabilités
-* Middleware d’erreur centralisé
-* Utilisation des ES Modules
-* Configuration centralisée
+* Routes: define endpoints
+* Controllers: handle requests and responses
+* Services: contain business logic
+* Repositories: handle data access
+* Middlewares: manage errors, 404, and other concerns
 
 ---
 
-## 🚀 Améliorations possibles
+## Best Practices Applied
 
-* 🔒 Authentification (JWT)
-* 🧪 Tests (Jest / Supertest)
-* 🗄️ Base de données (PostgreSQL / MongoDB)
-* 📘 Documentation API (Swagger)
-* 🛡️ Validation (Joi / Zod)
+* Modular and scalable structure
+* Separation of concerns
+* Centralized error handling
+* Use of ES Modules
+* Centralized configuration
 
 ---
 
-## 👨‍💻 Auteur
+## Possible Improvements
 
-Projet backend Express structuré pour servir de base clean et évolutive.
+* Authentication (JWT)
+* Testing (Jest / Supertest)
+* Database integration (PostgreSQL / MongoDB)
+* API documentation (Swagger)
+* Request validation (Joi / Zod)
+
+---
+
+## Author
+
+Express backend project structured as a clean and scalable foundation.
